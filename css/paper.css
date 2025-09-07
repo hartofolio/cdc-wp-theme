@@ -1,0 +1,76 @@
+@page { margin: 0 }
+body { margin: 0 }
+.sheet {
+  margin: 0;
+  overflow: hidden;
+  position: relative;
+  box-sizing: border-box;
+  page-break-after: always;
+}
+
+/** Paper sizes **/
+body.A3               .sheet { width: 297mm; height: 419mm }
+body.A3.landscape     .sheet { width: 420mm; height: 296mm }
+body.A4               .sheet { width: 210mm; height: 296mm }
+body.A4.landscape     .sheet { width: 297mm; height: 209mm }
+body.A5               .sheet { width: 148mm; height: 209mm }
+body.A5.landscape     .sheet { width: 210mm; height: 147mm }
+body.A6               .sheet { width: 104mm; height: 147mm }
+body.A6.landscape     .sheet { width: 147mm; height: 104mm }
+body.letter           .sheet { width: 216mm; height: 279mm }
+body.letter.landscape .sheet { width: 280mm; height: 215mm }
+body.legal            .sheet { width: 216mm; height: 356mm }
+body.legal.landscape  .sheet { width: 357mm; height: 215mm }
+
+/** Padding area **/
+.sheet.padding-10mm { padding: 10mm }
+.sheet.padding-15mm { padding: 15mm }
+.sheet.padding-20mm { padding: 20mm }
+.sheet.padding-25mm { padding: 25mm }
+
+/** For screen preview **/
+@media screen {
+  body { background: #e0e0e0 }
+  .sheet {
+    background: white;
+    box-shadow: 0 .5mm 2mm rgba(0,0,0,.3);
+    margin: 5mm auto;
+  }
+}
+
+/** Fix for Chrome issue #273306 **/
+@media print {
+           body.A3.landscape { width: 420mm }
+  body.A3, body.A4.landscape { width: 297mm }
+  body.A4, body.A5.landscape { width: 210mm }
+  body.A5, body.A6.landscape { width: 148mm }
+  body.A6					{ width:105mm }
+  body.letter, body.legal    { width: 216mm }
+  body.letter.landscape      { width: 280mm }
+  body.legal.landscape       { width: 357mm }
+}
+
+body{
+	color:#333;
+	font-family: 'Oswald', sans-serif;
+	font-size:5mm;
+	line-height:1.25;
+	font-weight:300;
+}
+strong{
+	font-weight:500;
+	color:#000;
+}
+header, .data-receiver, .data-shipping{margin-bottom:2.5mm !important;border-bottom:.5mm solid #ddd;padding-bottom:2.5mm !important;}
+.data-receiver, .data-shipping{padding-left:10mm;}
+.logo{float:left;background:#0066a1;padding:5mm;position:relative;padding-left:0;}
+.logo:before{content:"";display:block;position:absolute;top:0;right:100%;width:10mm;height:100%;background:#0066a1;}
+.logo:after{content:"";display:block;position:absolute;width:0;height:0;border-style:solid;border-color:transparent transparent transparent #0066a1;border-width:9mm 0 9mm 6mm;top:0;left:100%;}
+.logo > img{height:8mm;}
+header:after{content:"";display:table;clear:both;}
+.data-sender{margin-left:85mm !important;}
+.data-shipping table tr > td{padding-right:2mm;}
+.data-service{padding-left:10mm;}
+.data-service strong{font-size:1.5em;}
+.data-barcode{padding-left:10mm;padding-top:6mm;position:relative;}
+.data-barcode > span{display:block;position:absolute;bottom:0;right:0;height:.5mm;background:#ddd;width:100mm;}

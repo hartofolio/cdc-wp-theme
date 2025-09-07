@@ -1,0 +1,207 @@
+@media (max-width: 1024px) {
+	body.mmenu-active{
+		position:relative;
+		overflow:hidden;
+	}	
+	.box{
+		width:740px;
+	}
+	.mmenu{
+		display:block;
+	}
+    .admin-bar .mmenu{
+        top:48px;    
+    }
+	.main-menu{
+		margin:0;
+		padding:40px;
+		box-sizing:border-box;
+		position:fixed;
+		z-index:95;
+		width:100%;
+		height:100%;
+		top:0;
+		left:0;
+		background:rgba(255,255,255,.95);
+		display:none;
+	}
+	.mmenu-active .main-menu{
+		display:block;
+	}
+	.main-menu > ul{
+		width:280px;
+		max-width:100%;
+		margin:0 auto;
+	}
+	.main-menu > ul > li{
+		display:block;
+		border:none;
+		margin-bottom:4px;
+	}
+	.cta-box{
+		padding:80px 0;
+	}
+	.cta {
+		width:280px;
+	}
+	.welcome-content .post{
+		padding:0;
+	}
+	.testi-box{
+		margin:0;
+	}
+	.cdc-head-content{
+		padding:80px 0 60px;
+	}
+	.cdc-content-box{
+		margin-left:160px;
+	}
+	
+	.testimo-img{
+		width:80px;
+	}
+	.testimo-text{
+		margin:0 90px;
+	}
+	
+	.map-holder > iframe{
+		height:300px;
+	}
+	.post-row{
+	   flex-direction:column; 
+    }
+	.post-row > div{
+        width:100%;
+    }
+}
+@media (max-width: 767px) {
+	.box{
+		width:480px;
+	}
+	body{
+		font-size:14px;
+		line-height:1.3;
+	}
+	.site-head{
+		position:relative;
+	}
+	.admin-bar .site-head{
+        top:0; 
+    }
+	.head-height{
+		height:0;
+	}
+	.logged-in .head-height{
+		height:28px;
+	}
+	.cta {
+		width:200px;
+	}
+	.welcome-content, .point-content, .main-content, .testimonial-content > .bg-holder, .cdc-link-contact, .cdc-body-content{
+		padding:3em 0;
+	}
+	.point-box {
+		width: 110px;
+		height: 110px;
+		line-height: 110px;
+		font-size: 12px;
+	}
+	.value-row > div {
+		width: 100%;
+		float: none;
+		border-bottom: 1px solid #ddd;
+	}
+	.testi-box{
+		flex-direction:column;
+	}
+	.testi-text{
+		margin-right:0;
+	}
+	.testi-img{
+		margin-top: -20px;
+		width: 80px;
+		height:80px;
+		position: relative;
+		z-index: 1;
+	}
+	.testi-img > img{
+		width:80px;
+		height:80px;
+	}
+	.post-meta h1{
+		font-size:1.5em;
+	}
+	
+	.testimo-text{
+		padding:10px;
+	}
+	.imte .testimo-text{
+		margin-right:0;
+	}
+	.teim .testimo-text{
+		margin-left:0;
+	}
+	
+	.map-holder > iframe{
+		height:180px;
+	}
+	.post img.alignleft, .post img.alignright{
+        margin:0 auto;
+        display:block;
+        float:none;
+        max-width:100%;
+    }
+    .post img.aligncenter{
+        max-width:100%;
+    }	
+	.cust_pages-body-content .box{
+		overflow:scroll;
+	}
+}
+@media (max-width: 480px){
+	.box{
+		margin:0 5px;
+		width:auto;
+	}
+	body{
+		font-size:13px;
+		line-height:1.3;
+	}
+	.cta-box{
+		padding:60px 0 40px;
+	}
+	.cta{
+		width:160px;
+	}
+	.cta > div{
+		padding:0 10px;
+	}
+	.welcome-content, .point-content, .main-content, .testimonial-content > .bg-holder, .cdc-link-contact, .cdc-body-content{
+		padding:2em 0;
+	}
+	.cdc-content-box{
+		margin-left:20px;
+		margin-right:20px;
+	}
+	.cdc-content-box form{
+	   clear:both;
+	   padding-top:1em;
+    }
+	.cdc-logo-box{
+		margin:0 1em 0 0;
+	}
+	.cdc-link-contact a{
+		font-size:1.25em;
+	}
+	.cdc-head-content{
+		padding:60px 0 40px;
+	}
+} 
+@media (max-width: 360px){
+	.cta-box{
+		text-align:right;
+	}
+	.cta{
+		margin-right:15%;
+	}
+}
